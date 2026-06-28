@@ -13,3 +13,11 @@ task run(type: JavaExec){
     main = 'com.example.App'
     classpath = sourceSets.main.runtimeClasspath
 }
+jar{
+    mainfest{
+        attributes(
+            'Main-Class':
+'com.example.App'
+        )
+    }
+}
